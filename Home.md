@@ -25,7 +25,7 @@ After execution, you will get a sets of files
 * knn_query.dat - Contains kNN search results. Could be used in some visualizations.
 * energy.dat - Measure of the quality of the CVT points.
 
-Using `gnuplot`, `plot "energy.dat" u 1:2`, you can check the convergence of the CVT points per iterations. In the following plot, we can see that the energy nicely converges as the iteration proceeds.
+Using `gnuplot`, `plot "energy.dat"`, you can check the convergence of the CVT points per iterations. In the following plot, we can see that the energy nicely converges as the iteration proceeds.
 
 ![image](https://github.com/sangjun11316/centroidal_voronoi_tessellation_for_circle/assets/47601841/20d24884-7447-401d-83d6-892224daf2c8)
 
