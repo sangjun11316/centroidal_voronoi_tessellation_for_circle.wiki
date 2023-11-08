@@ -16,7 +16,7 @@ In most cases, 1,000 [arg2] works well in most cases.
 
 Following is an example of `./exe 10000 1000 1000`. So it will generate 10,000 CVT points with 10,000,000 randomly sampled nodes per each iteration, and in total 1,000 iterations will be repeated. We can see that the randomly initialized CVT points gets ordered as the iteration goes on.
 
-![image](https://github.com/sangjun11316/centroidal_voronoi_tessellation_for_circle/assets/47601841/07a37489-ae1a-47fd-90ad-13a727d0db4a)
+![image](https://github.com/sangjun11316/centroidal_voronoi_tessellation_for_circle/assets/47601841/841aa70f-b1d3-4d39-b212-b6007bcc0b16)
 
 After execution, you will get a sets of files
 * points_ref.dat - Generated CVT points. Most of the users will only interested in this file.
