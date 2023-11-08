@@ -32,4 +32,10 @@ Using `gnuplot`, `plot "energy.dat"`, you can check the convergence of the CVT p
 If you run `postproc.py` at the directory where you stored the above files, you can generage VTK files which greatly ease the inspection by eyes.
 * vtk_ref.vtk
 * vtk_query.vtk
+
 ![cvt_sjlee](https://github.com/sangjun11316/centroidal_voronoi_tessellation_for_circle/assets/47601841/00576171-dc79-4175-bc7b-2546e81ff14f)
+
+If we enlarge the view enough, we can see nice CVT structures as follows.
+
+![image](https://github.com/sangjun11316/centroidal_voronoi_tessellation_for_circle/assets/47601841/708ad2ef-c662-43d9-86d4-dd70f2216c71)
+
